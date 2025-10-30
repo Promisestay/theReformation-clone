@@ -2,7 +2,7 @@ import React from 'react'
 
 const Main = ({Image, Name, Text, alt, children}) => {
   return (
-    <div className='relative w-full h-screen font-serif'>
+    <div className='relative w-full h-full font-serif'>
         <img src={Image} alt={alt} className='w-full h-full object-cover'/>
         <div className='absolute inset-0 flex flex-col text-center items-center justify-center text-white px-4 sm:px-6 md:px-8 '>
           <span className='text-2xl sm:text-3xl md:text-3xl lg:text-4xl font-semibold'>{children}</span>
