@@ -1,4 +1,6 @@
 import { Routes, Route } from 'react-router-dom'
+import HomePage from './pages/Homepage.jsx'
+import DressesPage from './pages/DressesPage.jsx'
 import Header from './components/Header'
 import Main from './components/Main'
 import ProductCard from './components/ProductCard'
@@ -18,7 +20,7 @@ function HomePage() {
      </div> 
       <Header2/>
       
-      <div className='flex flex-wrap gap-2 justify-center text-center'>
+      <div className='w-full flex flex-wrap gap-2 justify-center px-4'>
         <ProductCard Image={"./image/img1.jpeg"} alt={"dress"} name={"New"}/>
         <ProductCard Image={"./image/img2.jpeg"} alt={"dress"} name={'Shoes'}/>
         <ProductCard Image={"./image/img3.jpeg"} alt={"dress"} name={'Date Night'}/>
@@ -29,7 +31,7 @@ function HomePage() {
         <Main Image={"./image/main2.jpeg"} alt={"sec main image"} Name={"→ Shop new"}/>
       </div>
 
-      <div className='flex flex-wrap gap-2 justify-center text-start pt-6 mx-4'>
+      <div className='w-full flex flex-wrap gap-2 justify-center px-4 pt-6'>
         <ProductCard Image={"./image/img5.webp"} alt={"Two-piece"} name={"Irene Cashmere Sweater & Scarf Set"} text={'N 347,000'}/>
         <ProductCard Image={"./image/img6.webp"} alt={"Two-piece"} name={'Chloe Teo Piece'} text={'N 474,400'}/>
         <ProductCard Image={"./image/img7.webp"} alt={"Two-piece"} name={'Stassie T-strap Pump'} text={'N 474,400'}/>
@@ -42,7 +44,7 @@ function HomePage() {
         Reformation <span className='italic font-light'>plus</span> Camille Rove
       </Main>
 
-      <div className='flex flex-wrap gap-2 justify-center text-start pt-6 mx-4'>
+      <div className='w-full flex flex-wrap gap-2 justify-center px-4 pt-6'>
         <ProductCard Image={"./image/img9.webp"} alt={"Two-piece"} name={"Bianca Silk Dress"} text={'N 553,900'}/>
         <ProductCard Image={"./image/img10.webp"} alt={"Two-piece"} name={'Bianca Silk Dress'} text={'N 553,900'}/>
         <ProductCard Image={"./image/img11.webp"} alt={"Two-piece"} name={'Camille Shoulder Bag'} text={'N 633,500'}/>
@@ -56,11 +58,11 @@ function HomePage() {
 
 function DressesPage() {
   return (
-    <div className="max-w-7xl text-center py-4 md:pt-20">
+    <div className=" text-center py-4 md:pt-20">
       <h1 className="text-[15px] md:text-xl sm:text-sm font-medium mb-2">Dresses</h1>
       <p className="text-[12px] md:text-[15px] mb-8 font-medium">Sustainable dresses. Kinda our thing.</p>
 
-      <div className='text-sm md:text-2xl w-[450px] md:w-[1000px] flex md:gap-5 gap-1 justify-center md:mx-16 overflow-x-auto p-2 md:flex  md:overflow-visible'>
+      <div className='text-sm md:text-2xl w-full flex md:gap-5 gap-1 justify-center md:mx-16 overflow-x-auto p-2 md:flex  md:overflow-visible'>
         <ProductCard Image={"./image/img17.webp"} alt={"dress"} name={"Irene Dress"}/>
         <ProductCard Image={"./image/img6.webp"} alt={"dress"} name={'Chloe Dress'} />
         <ProductCard Image={"./image/img13.webp"} alt={"dress"} name={'Stassie Dress'}/>
@@ -111,7 +113,7 @@ function DressesPage() {
 
 function App() {
   return (
-    <div>
+    <div className='w-full '>
 
       <Header/>
       
